@@ -1,0 +1,99 @@
+# =====================================================================
+#  PENGATURAN RADAR KONTEN
+#  File ini boleh lo edit langsung di GitHub (klik ikon pensil).
+#  Aturan penulisan: jangan hapus tanda titik dua ( : ) dan jaga
+#  jarak spasi di depan tiap baris tetap sama.
+# =====================================================================
+
+# Email tujuan notifikasi
+email_to: javierberliin@gmail.com
+
+# Model Claude yang dipakai
+#  - penilai: baca semua artikel, putuskan lolos/nggak (murah, cepat)
+#  - penulis_angle: nulis ide angle buat artikel yang lolos (lebih pintar)
+model_penilai: claude-haiku-5-5
+model_penulis_angle: claude-sonnet-5-5
+
+# Waktu pertama kali sebuah sumber ditambahkan, cuma N artikel terbaru
+# yang dinilai. Sisanya dianggap "udah lama" biar email pertama nggak banjir.
+artikel_pertama_per_sumber: 3
+
+# Rem biaya: maksimal artikel yang dinilai Claude dalam sekali jalan.
+# Sisanya otomatis dinilai di jadwal berikutnya.
+maks_penilaian_per_jalan: 60
+
+# ---------------------------------------------------------------------
+# SUMBER
+#  type: rss    -> baca feed RSS (paling stabil)
+#  type: scrape -> baca halaman web, ambil link yang cocok dengan pola
+# ---------------------------------------------------------------------
+sources:
+  - name: Hypebeast Fashion
+    type: rss
+    url: https://hypebeast.com/fashion/feed
+  - name: Hypebeast Footwear
+    type: rss
+    url: https://hypebeast.com/footwear/feed
+  - name: Hypebeast Design
+    type: rss
+    url: https://hypebeast.com/design/feed
+
+  - name: Highsnobiety
+    type: rss
+    url: https://www.highsnobiety.com/feeds/rss
+
+  - name: Dazed
+    type: rss
+    url: https://www.dazeddigital.com/rss
+
+  - name: Field Mag
+    type: rss
+    url: https://www.fieldmag.com/feed
+
+  - name: SSENSE Editorial
+    type: scrape
+    url: https://www.ssense.com/en-us/editorial
+    link_pattern: '^https://www\.ssense\.com/en-us/editorial/[a-z0-9-]+/[a-z0-9-]+/?$'
+
+  - name: Dover Street Market
+    type: scrape
+    url: https://london.doverstreetmarket.com/pages/new-items
+    link_pattern: '^https://(london\.doverstreetmarket\.com/pages|shop\.doverstreetmarket\.com/(collections|products))/[a-z0-9-]+/?$'
+    exclude_pattern: '(new-items|new-arrivals|all|sale|gift|about|contact|stores?|shipping|returns|faq|privacy|terms|careers|search|cart|account)/?$'
+
+# ---------------------------------------------------------------------
+# SARINGAN TAHAP 1 — KATA BUANG
+# Artikel yang JUDULNYA mengandung salah satu kata ini langsung dibuang
+# (nggak dikirim ke Claude, jadi hemat biaya). Huruf besar/kecil bebas.
+# ---------------------------------------------------------------------
+kata_buang:
+  - sale
+  - deal
+  - deals
+  - discount
+  - "% off"
+  - restock
+  - restocks
+  - giveaway
+  - gift guide
+  - gift ideas
+  - where to buy
+  - how to buy
+  - promo code
+  - coupon
+  - black friday
+  - cyber monday
+  - horoscope
+  - best drops
+
+# ---------------------------------------------------------------------
+# TOPIK PRIORITAS — dikasih ke Claude sebagai "radar" tambahan.
+# Bukan saringan kaku: artikel tanpa kata ini tetap bisa lolos.
+# ---------------------------------------------------------------------
+topik_prioritas:
+  - uprising brand (brand yang mulai naik)
+  - culture / scene / subculture
+  - skate
+  - lifestyle
+  - social
+  - fashion designers / designer
