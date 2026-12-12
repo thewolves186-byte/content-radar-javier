@@ -1,8 +1,23 @@
 {
  "health": {
-  "claude": {
+  "Hypebeast Design": {
    "alerted": false,
    "fails": 1,
+   "last_error": "feed kosong / nggak kebaca (bozo=<unknown>:22:2: mismatched tag)"
+  },
+  "Hypebeast Fashion": {
+   "alerted": false,
+   "fails": 1,
+   "last_error": "feed kosong / nggak kebaca (bozo=<unknown>:22:2: mismatched tag)"
+  },
+  "Hypebeast Footwear": {
+   "alerted": false,
+   "fails": 1,
+   "last_error": "feed kosong / nggak kebaca (bozo=<unknown>:22:2: mismatched tag)"
+  },
+  "claude": {
+   "alerted": false,
+   "fails": 2,
    "last_error": "ANTHROPIC_API_KEY belum diisi di GitHub Secrets"
   }
  },
@@ -1242,6 +1257,13 @@
    "st": "awal-dilewati",
    "t": "2026-12-12T01:31:15+00:00",
    "title": "Dr. Martens Can Actually Collab With Anybody"
+  },
+  "https://www.highsnobiety.com/p/rivian-gift-guide": {
+   "note": "gift guide",
+   "s": "Highsnobiety",
+   "st": "dibuang-keyword",
+   "t": "2026-12-12T06:29:08+00:00",
+   "title": "This Rivian Gift Guide Outfits All of Life’s Side Quests"
   },
   "https://www.ssense.com/en-us/editorial/art/jerry-hsu-how-about-never": {
    "s": "SSENSE Editorial",
