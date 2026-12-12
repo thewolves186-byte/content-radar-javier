@@ -1,0 +1,1360 @@
+{
+ "health": {
+  "claude": {
+   "alerted": false,
+   "fails": 1,
+   "last_error": "ANTHROPIC_API_KEY belum diisi di GitHub Secrets"
+  }
+ },
+ "items": {
+  "https://hypebeast.com/2026/11/audemars-piguet-ap-house-shanghai-opening-announcement-info": {
+   "s": "Hypebeast Design",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Audemars Piguet Restores a 1925 Jing'an Garden House for AP House Shanghai"
+  },
+  "https://hypebeast.com/2026/11/cake-architecture-triangle-lamp-info": {
+   "s": "Hypebeast Design",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Take a Look at CAKE’s Striking Aluminum Triangle Lamp"
+  },
+  "https://hypebeast.com/2026/11/exclusive-conversation-with-alessio-ascari-what-stays-when-the-hype-fades": {
+   "s": "Hypebeast Design",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Alessio Ascari on What Lasts Once the Hype Dies Down"
+  },
+  "https://hypebeast.com/2026/11/jay-z-paper-planes-droplet-reed-diffuser-collaboration-collection-release-info": {
+   "s": "Hypebeast Design",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Paper Planes and Droplet Bottle Mexican Tuberose in the Jet-Black “Paper Garden Nº1” Diffuser"
+  },
+  "https://hypebeast.com/2026/11/kengo-kumas-kai-water-culture-house-is-built-from-roughly-300000-handmade-bricks": {
+   "s": "Hypebeast Design",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Kengo Kuma’s KAI Water Culture House Is Built From Roughly 300,000 Handmade Bricks"
+  },
+  "https://hypebeast.com/2026/11/ralph-lauren-first-ever-standalone-home-store-milan-italy-opening-inside-look": {
+   "s": "Hypebeast Design",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Inside Ralph Lauren's First-Ever Standalone Home Store in Milan"
+  },
+  "https://hypebeast.com/2026/11/rolls-royce-backgammon-set-release-info": {
+   "s": "Hypebeast Design",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Rolls-Royce’s Backgammon Set Hides a Self-Centering Spirit of Ecstasy in Its Hinge"
+  },
+  "https://hypebeast.com/2026/11/secretlab-singapore-hq-visit": {
+   "s": "Hypebeast Design",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "How Did A Secretlab Chair End Up in Every Room That Matters?"
+  },
+  "https://hypebeast.com/2026/11/ssstein-fritz-hansen-collaboration-collection-apparel-furniture-release-info": {
+   "s": "Hypebeast Design",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Fritz Hansen and ssstein Merge Fashion and Furniture in New Collaborative Capsule"
+  },
+  "https://hypebeast.com/2026/11/stone-island-milan-flagship-store-renovation": {
+   "s": "Hypebeast Design",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Stone Island’s Milan Flagship Is a Material Research Lab in Its Own Right"
+  },
+  "https://hypebeast.com/2026/12/66-north-hoka-tor-ultra-lo-1185593-dgry-dark-grey-1185593-earb-earth-brown-1185593-gcb-glacier-blue-collaboration-release-info": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "66°North Reimagines HOKA’s Tor Ultra Lo in Three Icelandic-Inspired Colorways"
+  },
+  "https://hypebeast.com/2026/12/adidas-originals-japan-pet-holiday-2026-collection-release-info": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "adidas Originals' Holiday 2026 Pet Collection Means Matching Fits for You and Your Dog"
+  },
+  "https://hypebeast.com/2026/12/asap-rocky-puma-straycat-drop-2-406724-03-release-info": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "A$AP Rocky Makes the Black Cat Lucky With the PUMA Straycat"
+  },
+  "https://hypebeast.com/2026/12/atmos-pink-new-balance-204v-dolly-dot-u204v2jp-release-info": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "atmos Pink Covers the New Balance 204V \"Dolly Dot\" in Pale Pink Polka Dots"
+  },
+  "https://hypebeast.com/2026/12/bentley-picante-legacy-in-motion-collaboration-release-info": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Bentley and PICANTE Reunite With a One-of-One Convertible and 18-Piece Capsule"
+  },
+  "https://hypebeast.com/2026/12/best-drops-december-week-2-supreme-palace-skateboards-carhartt-wip": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "8 Drops You Don't Want to Miss This Week"
+  },
+  "https://hypebeast.com/2026/12/corteiz-nike-confirm-christmas-day-release-shox-r419-black-widow-release-info": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Corteiz and Nike Confirm Christmas Day Release for the Shox R419 \"Black Widow\""
+  },
+  "https://hypebeast.com/2026/12/drake-ovo-nfl-collaborative-capsule-eight-teams-release-info": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Drake's OVO and the NFL Unveil Collaborative Capsule for Eight Teams"
+  },
+  "https://hypebeast.com/2026/12/es-devlin-soho-house-greek-street-london": {
+   "s": "Hypebeast Design",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Es Devlin Turns Soho House's 40 Greek Street Into an Immersive Dining Room"
+  },
+  "https://hypebeast.com/2026/12/fit-check-zendaya-anya-taylor-joy-florence-pugh-jean-louis-scherrer-mcqueen-robert-wun-dune-part-three-london-premiere": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Fit Check: Zendaya, Anya Taylor-Joy, and Florence Pugh Channel the Cosmos at the 'Dune: Part Three' London Premiere"
+  },
+  "https://hypebeast.com/2026/12/fragment-design-timberland-6-inch-boot-3-eye-boat-shoe-tb0a5rnweq4-tb0a5rnw07f-tb0a5n5uw02-collaboration-release-info": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "fragment design Stamps Its Lightning Bolt on Timberland's 6-Inch Boot and 3-Eye Boat Shoe"
+  },
+  "https://hypebeast.com/2026/12/ikea-turns-sound-waves-into-sculptural-chrome-kulturell-bluetooth-speaker-release-info": {
+   "s": "Hypebeast Design",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "IKEA Turns Sound Waves Into Sculptural Chrome With the KULTURELL Bluetooth Speaker"
+  },
+  "https://hypebeast.com/2026/12/invincible-vans-lx-authentic-crash-work-release-info": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "INVINCIBLE Roughs Up the Vans LX Authentic for \"Crash Work\""
+  },
+  "https://hypebeast.com/2026/12/jacob-elordi-margot-robbie-audra-mcdonald-magic-johnson-co-chairs-2027-met-gala": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Jacob Elordi, Margot Robbie, Audra McDonald, and Magic Johnson to Co-Chair the 2027 Met Gala"
+  },
+  "https://hypebeast.com/2026/12/james-harden-adidas-basketball-introduce-harden-vol-11-launch-info": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "James Harden and adidas Basketball Introduce the Harden Vol. 11"
+  },
+  "https://hypebeast.com/2026/12/jjjjound-hanwag-lhasa-ii-debut-collaborative-boot-black-release-info": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Hanwag and JJJJound Unveil Their First Collaborative Lhasa II Hiking Boot"
+  },
+  "https://hypebeast.com/2026/12/john-ross-seventh-heaven-vans-old-skool-release": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "John Ross’ First Seventh Heaven Sneaker Comes With an Art Show"
+  },
+  "https://hypebeast.com/2026/12/kiko-kostadinov-dr-martens-made-in-england-toe-box-black-oxblood-strap-black-suede-collaboration-release-info": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Dr. Martens and Kiko Kostadinov Revive Two Styles From the “Dante” Collection"
+  },
+  "https://hypebeast.com/2026/12/kith-nike-air-max-95-kithmas-2026-collaboration-release-info": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Kith and Nike Unwrap Kids-Exclusive Air Max 95 Pack for \"Kithmas 2026\""
+  },
+  "https://hypebeast.com/2026/12/lart-de-lautomobile-levis-collaboration-release-info": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Levi’s® and L’Art de L’Automobile Tune Up Heritage Denim for Their First Drop"
+  },
+  "https://hypebeast.com/2026/12/louis-vuitton-unveils-biggest-store-in-the-world-visionary-journeys-lv-the-place-hong-kong-opening": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Louis Vuitton Unveils Its Biggest Store in the World With 'Visionary Journeys Hong Kong'"
+  },
+  "https://hypebeast.com/2026/12/neighborhood-adidas-originals-sstr-n-2026-collaboration-release-info": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "NEIGHBORHOOD and adidas Originals Reunite for Stealthy All-Black Superstar"
+  },
+  "https://hypebeast.com/2026/12/nike-air-force-1-low-knicks-scarface-first-look": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Nike Splits the Air Force 1 in Half for a \"Knicks Scarface\" Colorway"
+  },
+  "https://hypebeast.com/2026/12/nike-tekken-king-collection-apparel-footwear-campaign-release-info": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Nike and TEKKEN Bring Their In-Game \"King\" Collection to Life"
+  },
+  "https://hypebeast.com/2026/12/paisaboys-p-rod-1-nike-sb-collaboration-interview-info": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "The PAISABOYS x P-Rod 1 by Nike SB is For the Community"
+  },
+  "https://hypebeast.com/2026/12/pantone-14-4812-aqua-splash-color-of-the-year-2027": {
+   "s": "Hypebeast Design",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "PANTONE 14-4812 \"Aqua Splash\" Is the Color of the Year for 2027"
+  },
+  "https://hypebeast.com/2026/12/princess-diana-revenge-dress-record-7-2-million-usd-sale-sothebys-auction": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Princess Diana's Iconic \"Revenge Dress\" Sells for a Record $7.2 Million USD at Sotheby’s"
+  },
+  "https://hypebeast.com/2026/12/star-wars-columbia-cassian-andor-collection-release-date": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Columbia Marks 10 Years of ‘Rogue One’ With a Rugged ‘Cassian Andor’ Collection"
+  },
+  "https://hypebeast.com/2026/12/streetsouk-nike-air-force-1-low-collaboration-release-info": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "StreetSouk and Nike Unveil Debut Collaborative Air Force 1 Low"
+  },
+  "https://hypebeast.com/2026/12/timberland-denim-tears-fall-winter-fw-2026-collaboration-collection-release-info": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Timberland x Denim Tears FW26 Stamps the Cotton Wreath on New York's Favorite Boots"
+  },
+  "https://hypebeast.com/2026/12/tom-wood-opens-fifth-japanese-store-inside-150-year-old-kyoto-machiya-house-news": {
+   "s": "Hypebeast Design",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Tom Wood Opens Its Fifth Japanese Store Inside a 150-Year-Old Kyoto Machiya House"
+  },
+  "https://hypebeast.com/2026/12/undercover-cindy-sherman-special-md-dsmg-info": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "UNDERCOVER Releases Special Items Featuring Artwork by Cindy Sherman"
+  },
+  "https://hypebeast.com/2026/12/verdy-holidays-dsm-collaboration-release-info": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "VERDY Decks the Halls of Dover Street Market With Festive Capsule"
+  },
+  "https://hypebeast.com/2026/12/virgil-abloh-pan-african-flag-supreme-box-logo-the-codes-nyc": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Virgil Abloh’s Pan-African Flag Supreme Box Logo Drops at ‘The Codes’ in NYC"
+  },
+  "https://hypebeast.com/2026/12/virgil-abloh-the-codes-retrospective-exhibition-officially-opens-in-new-york-inside-look": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "'Virgil Abloh: The Codes' Retrospective Exhibition Officially Opens in New York"
+  },
+  "https://hypebeast.com/2026/12/virginia-adistar-jellyfish-by-pharrell-kk2888-kk2889-collaboration-release-info": {
+   "s": "Hypebeast Footwear",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "adidas Originals and Pharrell's VIRGINIA Unveil Earth-Toned Adistar Jellyfish Duo"
+  },
+  "https://hypebeast.com/2026/12/wrangler-miu-miu-upcycled-cowboy-cut-jeans-release-info-collection-announcement": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Miu Miu Laces Up Wrangler's Vintage Cowboy Cut Jeans for Its Upcycled Collab"
+  },
+  "https://hypebeast.com/2026/12/wu-tang-clan-albino-preto-collaboration-collection-release-info": {
+   "s": "Hypebeast Fashion",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "The Latest Wu-Tang Clan x Albino & Preto Capsule Proves the Wu Is for the Dojo Too"
+  },
+  "https://london.doverstreetmarket.com/pages/appointment": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Book an appointment"
+  },
+  "https://london.doverstreetmarket.com/pages/basement": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Basement"
+  },
+  "https://london.doverstreetmarket.com/pages/comme-des-garcons-collections": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Comme des Garçons"
+  },
+  "https://london.doverstreetmarket.com/pages/first-floor": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "First Floor"
+  },
+  "https://london.doverstreetmarket.com/pages/floorguide": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Floorguide"
+  },
+  "https://london.doverstreetmarket.com/pages/ground-floor": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Ground Floor"
+  },
+  "https://london.doverstreetmarket.com/pages/holidays-at-dsm": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Holidays at DSM"
+  },
+  "https://london.doverstreetmarket.com/pages/new-spaces": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "New Spaces"
+  },
+  "https://london.doverstreetmarket.com/pages/phoebe-philo": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "More information"
+  },
+  "https://london.doverstreetmarket.com/pages/rose-bakery": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Rose Bakery"
+  },
+  "https://london.doverstreetmarket.com/pages/second-floor": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Second Floor"
+  },
+  "https://london.doverstreetmarket.com/pages/stone-island-x-dsm": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Stone Island | Dover Street Market"
+  },
+  "https://london.doverstreetmarket.com/pages/stussy-cdg": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "MORE INFORMATION"
+  },
+  "https://london.doverstreetmarket.com/pages/third-floor": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Third Floor"
+  },
+  "https://london.doverstreetmarket.com/pages/verdy-holidays-at-dsm": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Click here for more information"
+  },
+  "https://london.doverstreetmarket.com/pages/web-accessibility": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Accessibility"
+  },
+  "https://shop.doverstreetmarket.com/collections/a-presse": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "A.Presse"
+  },
+  "https://shop.doverstreetmarket.com/collections/alabaster-industries": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Alabaster Industries"
+  },
+  "https://shop.doverstreetmarket.com/collections/august-barron": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "August Barron"
+  },
+  "https://shop.doverstreetmarket.com/collections/balenciaga": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Balenciaga"
+  },
+  "https://shop.doverstreetmarket.com/collections/bottega-veneta": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Bottega Veneta"
+  },
+  "https://shop.doverstreetmarket.com/collections/bunney": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Bunney"
+  },
+  "https://shop.doverstreetmarket.com/collections/cdg-homme": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "CDG Homme x New Balance"
+  },
+  "https://shop.doverstreetmarket.com/collections/cdg-x-bearbrick": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "COMME des GARÇONS and Be@rbrick"
+  },
+  "https://shop.doverstreetmarket.com/collections/chopova-lowena": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Dr. Martens x Chopova Lowena"
+  },
+  "https://shop.doverstreetmarket.com/collections/comme-des-garcons-wallet": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Comme des Garçons Wallet"
+  },
+  "https://shop.doverstreetmarket.com/collections/daniela-gregis": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Daniela Gregis"
+  },
+  "https://shop.doverstreetmarket.com/collections/denim-tears": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Denim Tears"
+  },
+  "https://shop.doverstreetmarket.com/collections/doble-vintage-watches": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Doble Vintage Watches"
+  },
+  "https://shop.doverstreetmarket.com/collections/lili-curia": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Lili Curia"
+  },
+  "https://shop.doverstreetmarket.com/collections/melitta-baumeister": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Nike x Melitta Baumeister"
+  },
+  "https://shop.doverstreetmarket.com/collections/mfpen": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "e-shop"
+  },
+  "https://shop.doverstreetmarket.com/collections/miu-miu": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Miu Miu"
+  },
+  "https://shop.doverstreetmarket.com/collections/namacheko": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Namacheko"
+  },
+  "https://shop.doverstreetmarket.com/collections/nike": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Nike x Carhartt WIP"
+  },
+  "https://shop.doverstreetmarket.com/collections/palace": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Palace"
+  },
+  "https://shop.doverstreetmarket.com/collections/paly": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "e-shop"
+  },
+  "https://shop.doverstreetmarket.com/collections/prada": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "E-SHOP"
+  },
+  "https://shop.doverstreetmarket.com/collections/rick-owens": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Moncler + Rick Owens"
+  },
+  "https://shop.doverstreetmarket.com/collections/sandy-liang": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Sandy Liang"
+  },
+  "https://shop.doverstreetmarket.com/collections/shops-undercover": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Undercover"
+  },
+  "https://shop.doverstreetmarket.com/collections/simone-rocha": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Simone Rocha x Crocs"
+  },
+  "https://shop.doverstreetmarket.com/collections/stone-island": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "on the DSML E-SHOP."
+  },
+  "https://shop.doverstreetmarket.com/collections/tom-wood": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Tom Wood"
+  },
+  "https://shop.doverstreetmarket.com/collections/verdy-holidays-at-dsm": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "CDG Wallet for Verdy Holidays at DSM"
+  },
+  "https://shop.doverstreetmarket.com/collections/vivienne-westwood": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Vivienne Westwood"
+  },
+  "https://shop.doverstreetmarket.com/products/nike-mens-air-jordan-4-retro-og-black-fi-ss27-ix8180-001": {
+   "s": "Dover Street Market",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Air Jordan"
+  },
+  "https://www.dazeddigital.com/beauty/article/71490/1/ivan-nez-make-up-artist-mua-doja-cat-tour-zara-larsson-kali-uchis": {
+   "s": "Dazed",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Ivan Núñez is the MUA behind Doja Cat’s many tour faces"
+  },
+  "https://www.dazeddigital.com/fashion/article/32285/1/the-mcqueen-show-that-changed-the-future-of-fashion-platos-atlantis-nick-knight": {
+   "s": "Dazed",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Plato’s Atlantis: The McQueen show that changed the future of fashion"
+  },
+  "https://www.dazeddigital.com/fashion/article/71469/1/inside-pandora-s-star-studded-night-at-the-fashion-awards-2026": {
+   "s": "Dazed",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Inside Pandora’s star-studded night at The Fashion Awards 2026"
+  },
+  "https://www.dazeddigital.com/fashion/article/71478/1/k-way-explores-london-with-the-communities-who-know-it-best": {
+   "s": "Dazed",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "K-Way explores London with the communities who know it best"
+  },
+  "https://www.dazeddigital.com/fashion/article/71511/1/kim-kardashian-skims-the-north-face-new-collection": {
+   "s": "Dazed",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Skiwear for baddies: The North Face and Skims drop their latest collab"
+  },
+  "https://www.dazeddigital.com/fashion/article/71512/1/bras-bookworms-and-ballhogs-the-2026-fashion-style-trend-report-is-here": {
+   "s": "Dazed",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Bras, bookworms and ballhogs! The 2026 trend report is here"
+  },
+  "https://www.dazeddigital.com/fashion/article/71520/1/adidas-originals-took-over-a-200-year-old-fort-jaipur-india-ss27": {
+   "s": "Dazed",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "adidas Originals just took over a 200-year-old fort in Jaipur"
+  },
+  "https://www.dazeddigital.com/film-tv/article/71517/1/paris-exclusive-lakay-screening-dazed-club-mubi-france-haitian-cinema": {
+   "s": "Dazed",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Inside Paris’s exclusive Lakay screening with Dazed Club and MUBI France"
+  },
+  "https://www.dazeddigital.com/life-culture/article/71497/1/2026-the-year-everything-became-a-bet-kalshi-polymarket-prediction-markets": {
+   "s": "Dazed",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "2026: The year everything became a bet"
+  },
+  "https://www.dazeddigital.com/life-culture/article/71507/1/who-gets-to-be-a-weird-girl-winter-performative-odd-young-women-social-media": {
+   "s": "Dazed",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Who gets to be a ‘weird girl’?"
+  },
+  "https://www.dazeddigital.com/music/article/71509/1/zohran-mamdani-10-favourite-tracks-2026-new-york-mayor-playlist-drake-kim-petras": {
+   "s": "Dazed",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Zohran Mamdani selects: The 10 best tracks of 2026"
+  },
+  "https://www.dazeddigital.com/music/article/71518/1/meet-the-collectives-shaping-delhi-s-underground-scene-indian-electronic-music": {
+   "s": "Dazed",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Meet the collectives shaping Delhi’s underground music scene"
+  },
+  "https://www.fieldmag.com/articles/2026-jeep-recon-electric-4x4": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "With All-New Recon EV, Jeep Might Have Made the Ultimate Adventure Rig for City Folks"
+  },
+  "https://www.fieldmag.com/articles/7mesh-transitions-to-outdoor-brand": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Why Squamish Cycling Brand 7mesh Wants to be Known as a Multi-Sport Outdoor Brand"
+  },
+  "https://www.fieldmag.com/articles/active-cultures-store-salt-lake-city": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Inside Active Cultures, a New Retail Concept Cultivating Running Culture in Salt Lake"
+  },
+  "https://www.fieldmag.com/articles/adidas-terrex-freehiker-3-hiking-shoe-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "New Adidas Freehiker 3 Brings Cutting Edge Sneaker Tech to Hiking Footwear"
+  },
+  "https://www.fieldmag.com/articles/alt-cycling-explained": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Why Alt Cycling Is the Best Approach to Riding Bikes"
+  },
+  "https://www.fieldmag.com/articles/arcteryx-sperro-sv-system-0": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The Sperro SV Shell Proves Arc'teryx's New System 0 Circular Design Platform Works"
+  },
+  "https://www.fieldmag.com/articles/are-sweden-summer-travel-guide": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "What to Do During a Summer Trip to Åre, Sweden's Famous Ski Town"
+  },
+  "https://www.fieldmag.com/articles/atlantic-coastal-supplies-shawn-lowry-interview": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Shawn Lowry of Atlantic Coastal Supplies on Coastal Apparel, Good Hats & Great Pubs"
+  },
+  "https://www.fieldmag.com/articles/barrel-vs-cube-sauna": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Barrel vs. Cube Sauna: Which One Should You Pick?"
+  },
+  "https://www.fieldmag.com/articles/beams-arcteryx-25-years-of-collaboration": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "BEAMS & Arc’teryx Mark 25 Years of Collabs With New Climbing Kit and Jacket Reissue"
+  },
+  "https://www.fieldmag.com/articles/berlin-wall-trail-guide": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "How to Hike Berlin’s 100-Mile Wall Trail Through Germany's Capital City"
+  },
+  "https://www.fieldmag.com/articles/best-fishing-shirts": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The 9 Best Fishing Shirts for Organizing Tackle in Style on the Water"
+  },
+  "https://www.fieldmag.com/articles/best-folding-utility-wagons": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The 7 Best Folding Utility Wagons for Hauling Gear to the Beach & Campsite"
+  },
+  "https://www.fieldmag.com/articles/best-hiking-pants-for-women": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The 9 Best Hiking Pants for Women, Tested & Approved"
+  },
+  "https://www.fieldmag.com/articles/best-hiking-sandals-guide": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The 9 Best Hiking Sandals for Men, Tested & Approved"
+  },
+  "https://www.fieldmag.com/articles/best-medium-format-film-cameras": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The 10 Best Medium Format Film Cameras to Buy in 2026"
+  },
+  "https://www.fieldmag.com/articles/best-midlayers-for-outdoors": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The 10 Best Midlayers for Outdoor Adventure, Tested & Reviewed"
+  },
+  "https://www.fieldmag.com/articles/best-point-and-shoot-film-cameras": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "11 Best Point & Shoot Film Cameras for Photographers of All Skill Levels"
+  },
+  "https://www.fieldmag.com/articles/best-running-shorts-guide": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The Best Shorts for Year Round Runners, Tested and Reviewed"
+  },
+  "https://www.fieldmag.com/articles/best-sling-bags": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The 16 Best Sling Bags for Everyday Use, Travel, and Adventure"
+  },
+  "https://www.fieldmag.com/articles/best-sun-shirts-sun-hoodies": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The 12 Best Protective Sun Shirts & Sun Hoodies for Staying Cool"
+  },
+  "https://www.fieldmag.com/articles/best-ultralight-backpacking-quilts-guide": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The 7 Best Ultralight Backpacking Quilts of 2026, Tested and Reviewed"
+  },
+  "https://www.fieldmag.com/articles/best-ultralight-hiking-brands": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The Top 16 Ultralight Backpacking Brands to Have on Your Radar"
+  },
+  "https://www.fieldmag.com/articles/best-ultralight-sleeping-pads-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The 9 Best Ultralight Sleeping Pads for Lightweight Backpacking Adventures"
+  },
+  "https://www.fieldmag.com/articles/best-ultralight-tents-guide": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "10 Best Ultralight Tents of 2026, Trail-Tested and Reviewed"
+  },
+  "https://www.fieldmag.com/articles/big-agness-vst-tents": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Big Agnes Introduces New VST Tents Line of UL Shelters That Don't Skimp on Features"
+  },
+  "https://www.fieldmag.com/articles/big-rock-candy-mountaineering-samuel-hardeman-interview": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "How Big Rock Candy Mountaineering Finds Inspiration in Vintage Outdoor Gear"
+  },
+  "https://www.fieldmag.com/articles/black-diamond-norda-000-design-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Sole Searching: Designing Norda x Black Diamond's New Norda 000 Mountain Running Shoe"
+  },
+  "https://www.fieldmag.com/articles/brooks-cascadia-20-trail-shoe-design": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Sole Searching: How Brooks Retooled the Iconic Cascadia Shoe for Modern Trail Running"
+  },
+  "https://www.fieldmag.com/articles/burton-depop-archive-shop": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Burton Drops 50 Years of Mountain Style in New Depop Archive Shop"
+  },
+  "https://www.fieldmag.com/articles/cabin-artist-residency-programs": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "These 10 Artist Residency Programs Take Place In Epic Remote Cabins Around the World"
+  },
+  "https://www.fieldmag.com/articles/chasing-trout-and-car-camping-in-idaho": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Two Weeks Chasing Trout & Car Camping Across Remote Parts of Idaho"
+  },
+  "https://www.fieldmag.com/articles/complete-history-of-gramicci": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The Complete History of Gramicci, Rock Climbing's Original Dirtbag Brand"
+  },
+  "https://www.fieldmag.com/articles/complete-history-of-montbell-japan": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "How Montbell Became Japan's Most Beloved Outdoor Brand"
+  },
+  "https://www.fieldmag.com/articles/danners-outerwear-apparel-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Beloved Boot Maker Danner Now Makes Apparel, and It's Honestly Really Good"
+  },
+  "https://www.fieldmag.com/articles/fly-fishing-car-camping-gear-guide": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "All the Gear I Used During Two Weeks of Fly Fishing and Truck Camping in Idaho"
+  },
+  "https://www.fieldmag.com/articles/gossamer-gear-free-1p-ultralight-tent": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Gossamer Gear's New Tent Achieves UL Innovation With an Old-School Feature"
+  },
+  "https://www.fieldmag.com/articles/hermanos-koumori-mexico-city-running-brand": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "In Mexico City, Hermanos Koumori Brings Style and Performance to the Running Scene"
+  },
+  "https://www.fieldmag.com/articles/hikerkind-alpha-fleece-midlayer-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Hikerkind's Take on an Ultralight Alpha Fleece Is Designed With Women in Mind"
+  },
+  "https://www.fieldmag.com/articles/hoka-tecton-x-4-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Hoka Tecton X 4 Review: This Carbon Plated Racer Is for Any Kind of Trail"
+  },
+  "https://www.fieldmag.com/articles/hoka-x-66north-collaboration": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Testing HOKA x 66ºNorth's First Footwear Collaboration on a Tour of Iceland"
+  },
+  "https://www.fieldmag.com/articles/how-adventure-films-docs-get-made-ethical-dilemma": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Doc or It Didn’t Happen: How Elite Athletes Approach Big Projects & Film Budgets"
+  },
+  "https://www.fieldmag.com/articles/how-raide-designs-for-outdoor-performance": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Inside Raide’s Unapologetic Design Ethos of Performance at Any Cost"
+  },
+  "https://www.fieldmag.com/articles/how-vincent-bouillard-balances-running-and-life": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Inside the Mind (& Schedule) of Trail Running's Elite Everyman Vincent Bouillard"
+  },
+  "https://www.fieldmag.com/articles/inside-arcteryx-walk-gently": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "How Arc’teryx Brings Authentic Indigenous Design to Modern Outerwear"
+  },
+  "https://www.fieldmag.com/articles/inside-gore-tex-labs-with-hoka": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "A Peek Inside Gore-Tex HQ to See How the Best Waterproof Running Shoes Are Made"
+  },
+  "https://www.fieldmag.com/articles/inside-klattermusen-verkstad-workshop": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Inside Klättermusen Verkstad, a New Workshop & Outdoorsy Creative Hub in Stockholm"
+  },
+  "https://www.fieldmag.com/articles/inside-snow-peak-north-america-headquarters": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Why Snow Peak Made the PNW Its Base Camp in North America"
+  },
+  "https://www.fieldmag.com/articles/inside-svalbards-growing-tourism-scene": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "In the World's Icy Far North, Polar Bears Roam & a Tourism Scene Is on the Rise"
+  },
+  "https://www.fieldmag.com/articles/is-trail-runnings-growth-good": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Everyone Says Trail Running Is Growing—What Does That Actually Mean for the Sport?"
+  },
+  "https://www.fieldmag.com/articles/january-scignal-running-shoe-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "JANUARY Is A New Running Brand to Know. Here's How Its First Shoe Stacks Up"
+  },
+  "https://www.fieldmag.com/articles/japanese-outdoor-brands": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "17 Japanese Outdoor Brands You Need to Know About"
+  },
+  "https://www.fieldmag.com/articles/jeff-waldman-interview-cabin-the-land-book": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Q&A: Jeff Waldman on Building Cabins, Good Tools, & Making His New Book \"The Land\""
+  },
+  "https://www.fieldmag.com/articles/joolca-hottap-go-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Joolca HOTTAP Go Review: The Most Portable Camp Shower for Dirty Adventures"
+  },
+  "https://www.fieldmag.com/articles/juniper-lodge-colorado-treehouse-hotel-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "What It's Like to Stay at Colorado's First Treehouse Hotel"
+  },
+  "https://www.fieldmag.com/articles/katsuo-trail-japan-hiking-guide": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Everything You Need to Know to Hike the Katsuo Trail, Japan's New Long-Distance Trail"
+  },
+  "https://www.fieldmag.com/articles/keen-made-USA-shoe-manufacturing": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Why KEEN's Effort to Build More Shoes in America Starts With Lifestyle"
+  },
+  "https://www.fieldmag.com/articles/klattermusen-the-call-trekking-apparel": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Klättermusen Calls Us to Escape the Everyday With New Gear & Trippy Film Series"
+  },
+  "https://www.fieldmag.com/articles/lantern-camp-hotel-review-acadia-maine": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "At Maine's First Landscape Hotel Guests Stay in Minimalist Cabins on a Blueberry Farm"
+  },
+  "https://www.fieldmag.com/articles/laru-beya-fundraiser-shared-waters-auction": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Artists and Surfboard Shapers Together for Laru Beya"
+  },
+  "https://www.fieldmag.com/articles/lessons-from-sea-kayaking-maine": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Hard-Earned Lessons From a First-Time Sea Kayaker's Trip on the Maine Island Trail"
+  },
+  "https://www.fieldmag.com/articles/lgbtq-outdoor-groups-nonprofits": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "22 LGBTQ+ Outdoor Groups to Support During Pride and Beyond"
+  },
+  "https://www.fieldmag.com/articles/matt-mendes-indigenous-fly-fishing": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Angling With Indigenous Guide Matt Mendes, I Brought Home More Than Fish Stories"
+  },
+  "https://www.fieldmag.com/articles/mountain-hardwear-stretchdown-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "How Mountain Hardwear Made a Stretchier, Burlier Puffy Jacket"
+  },
+  "https://www.fieldmag.com/articles/moxie-women-owned-guiding-company": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "This Women-Owned Guiding Company Is Making Mountain Adventures More Inclusive"
+  },
+  "https://www.fieldmag.com/articles/nootka-north-american-saunas": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "How Nootka Makes Premium North American-Made Saunas at An Accessible Price"
+  },
+  "https://www.fieldmag.com/articles/norda-055-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "First Impressions With Norda's New 055 All-Mountain Trail Running Shoe"
+  },
+  "https://www.fieldmag.com/articles/norda-releases-aura-hydration-vest": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Athlete Insight & Big Trail Races Are at the Core of Norda's First Hydration Vest"
+  },
+  "https://www.fieldmag.com/articles/old-time-hawkey-two-hearted-ipa-bells-brewery": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Old Time Hawkey & Two Hearted IPA Team Up to Celebrate All Things Midwest"
+  },
+  "https://www.fieldmag.com/articles/peak-performance-x-ruohan-wang-interview": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "How Artist Ruohan Wang Designed Transcendent Ultralight Gear for Peak Performance"
+  },
+  "https://www.fieldmag.com/articles/pemi-ridge-rush-mountain-hardwear": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Pemi Ridge Rush: Reflections From an 18-Mile Hut Hike in the Rugged White Mountains"
+  },
+  "https://www.fieldmag.com/articles/polartec-alpha-guide": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Everything You Need to Know About Polartec Alpha, the Performance Fleece Final Boss"
+  },
+  "https://www.fieldmag.com/articles/pruzan-womens-running-brand-profile": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "For Running Apparel Brand Pruzan, Femininity and Sport Aren’t Opposing Forces"
+  },
+  "https://www.fieldmag.com/articles/purple-mountain-observatory-vibram-calyx": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Purple Mountain Observatory Revamps Its Waterproof Calyx Camp Shoe"
+  },
+  "https://www.fieldmag.com/articles/raide-winter-collection-2027": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Raide's New Winter Collection Is All About Skiing More With Less"
+  },
+  "https://www.fieldmag.com/articles/raide-womens-LF-2L-running-belt-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Raide Women’s LF 2L Review: Finally, a Women’s-Specific Running Belt"
+  },
+  "https://www.fieldmag.com/articles/return-of-diadora": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "How Italian Shoe Brand Diadora Is Pushing Performance While Holding onto Heritage"
+  },
+  "https://www.fieldmag.com/articles/return-of-galibier-footwear-brand-profile": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Behind the Return of Galibier, an Iconic French Alpine Brand You Should Know"
+  },
+  "https://www.fieldmag.com/articles/satisfy-coros-apex-4-gps-watch-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The New Satisfy x Coros Collab Watch Is Just for Runners & That's Why It's Good"
+  },
+  "https://www.fieldmag.com/articles/scotland-right-to-roam-cairngorms-national-park": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "How to Experience Scotland's Right to Roam in Cairngorms National Park"
+  },
+  "https://www.fieldmag.com/articles/smartwater-alternatives-reusable-ultralight-water-bottles": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Smartwater Swaps: The Best Reusable Bottle Alternatives to This Thru-Hiking Favorite"
+  },
+  "https://www.fieldmag.com/articles/stormnet-weather-app-for-outdoor-adventures": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Stormnet: The New Weather App to Download Before your Next Big Outdoor Adventure"
+  },
+  "https://www.fieldmag.com/articles/tern-hsd-s11-ebike-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The Tern HSD S11 E-bike Got This Longtime NYC Bike Commuter to Go Electric"
+  },
+  "https://www.fieldmag.com/articles/textile-dye-environmental-impact": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The Hidden Cost of Colorful Gear & the Outdoor Brands Working to Change It"
+  },
+  "https://www.fieldmag.com/articles/the-effort-to-make-adaptive-outdoor-gear": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "How Adaptive Athletes Are Helping Big Outdoor Brands Make More Inclusive Gear"
+  },
+  "https://www.fieldmag.com/articles/the-north-face-summit-nuptse-reversible": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The North Face Reimagines the Iconic Nuptse With Reversible Down & Summit Series"
+  },
+  "https://www.fieldmag.com/articles/the-north-face-trail-running-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "It’s Time For Trail Runners to Take The North Face Seriously"
+  },
+  "https://www.fieldmag.com/articles/topo-designs-teardrop-backpack-review": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Topo Designs’ New Teardrop Backpack Recalls the Brand's Retro Roots"
+  },
+  "https://www.fieldmag.com/articles/transparent-gear-trend-explained": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "What's Up With All This New See-Through Outdoor Gear?"
+  },
+  "https://www.fieldmag.com/articles/ultralight-trekking-pole-vs-freestanding-tent": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Why Are All the Ultralight Brands Making Freestanding Tents Now?"
+  },
+  "https://www.fieldmag.com/articles/via-ferrata-guide-united-states": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "What Is a Via Ferrata & the 16 Best Spots to Try It in the US"
+  },
+  "https://www.fieldmag.com/articles/vivobarefoot-x-moonlight-gear-snow-surf-boots": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Vivobarefoot & Moonlight Gear Debut New Barefoot Shoes for Skate & Snow"
+  },
+  "https://www.fieldmag.com/articles/what-is-fastpacking-guide": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Why Fastpacking, a Trail Running and Ultralight Hiking Hybrid, Is Taking Over Trails"
+  },
+  "https://www.fieldmag.com/articles/what-is-the-north-face-red-box": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Is The North Face's Red Box Collection Purple Label for North America?"
+  },
+  "https://www.fieldmag.com/articles/why-UTMB-is-good-for-womens-trail-running": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "How UTMB Became a Chaotic Spectacle and the Race Women Runners Deserve"
+  },
+  "https://www.fieldmag.com/articles/why-adventurous-adults-should-take-lessons": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Why Adventurous Adults Should Get Over Their Egos and Take a Damn Lesson"
+  },
+  "https://www.fieldmag.com/articles/winter-hiking-gift-ideas": {
+   "s": "Field Mag",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "13 Gift Ideas for Winter Hikers Logging Miles through Cold, Wind, and Snow"
+  },
+  "https://www.highsnobiety.com/p/a-very-marc-jacobs-holiday": {
+   "s": "Highsnobiety",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "A Marc Jacobs Holiday: The Pursuit of the Finer Things"
+  },
+  "https://www.highsnobiety.com/p/dr-martens-collabs": {
+   "s": "Highsnobiety",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:15+00:00",
+   "title": "Dr. Martens Can Actually Collab With Anybody"
+  },
+  "https://www.ssense.com/en-us/editorial/art/jerry-hsu-how-about-never": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Jerry Hsu’s Empty Space Art Sep 3 The skateboarder and photographer opens up about his new photobook ‘How About Never,’ his creative process, and living alone f"
+  },
+  "https://www.ssense.com/en-us/editorial/art/saul-williams-interview": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Saul Williams Knows What the Moment Requires Art Sep 18 The legendary multi-hyphenate actor and poet talks style, Palestine, and the limits of Black capitalism."
+  },
+  "https://www.ssense.com/en-us/editorial/art/stan-squirewell-the-weight-of-grace": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Stan Squirewell Builds a House Art Oct 2 The 48-year-old artist expands his work into three dimensions with ‘The Weight of Grace.’"
+  },
+  "https://www.ssense.com/en-us/editorial/culture/chris-black-hanover-profile": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Chris Black Can’t Slow Down Culture Sep 10 The How Long Gone co-host and founder of Hanover opens up about everything."
+  },
+  "https://www.ssense.com/en-us/editorial/culture/ruby-justice-thelot-in-defense-of-being-on-line": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Ruby Justice Thelot Knows How We Can Build a Better Relationship with Our Phones Culture Nov 18 The internet researcher and adjunct professor at NYU’s forthcomi"
+  },
+  "https://www.ssense.com/en-us/editorial/culture/umru-minecraft-profile": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "How Umru Joined the Game Culture Oct 22 The sought-after producer and DJ has made hits for the likes of Charli XCX and his old roommate underscores. So we decid"
+  },
+  "https://www.ssense.com/en-us/editorial/fashion/anti-surveillance-clothing": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The Rise of Anti-Surveillance Clothing Fashion Nov 5 Flock cameras, Ring doorbells, a new generation of wearables—the surveillance state is here. Can clothes de"
+  },
+  "https://www.ssense.com/en-us/editorial/fashion/fashion-butt-cleavage": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "What’s Cracking Fashion Oct 15 Why butt cleavage is having a moment in fashion."
+  },
+  "https://www.ssense.com/en-us/editorial/fashion/inside-ssenses-salon-de-refuses-paris-pop-up": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Inside SSENSE’s Steamy Salon de Refusés Paris Pop-Up Fashion Oct 5 Inside SSENSE’s Salon de Refusés Paris Pop-Up"
+  },
+  "https://www.ssense.com/en-us/editorial/fashion/margiela-tabi-collectors": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The Tabi Diehards of Seoul Fashion Nov 25 Four creatives show off their impressive collections of Maison Margiela’s iconic split toe."
+  },
+  "https://www.ssense.com/en-us/editorial/fashion/sandy-liang-dressing-up-rizzoli-book": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Dressing Up for Life with Sandy Liang Fashion Aug 27 On the occasion of her new Rizzoli monograph, ‘Dressing Up: Sandy Liang,’ the designer reflects on building"
+  },
+  "https://www.ssense.com/en-us/editorial/fashion/ssense-emerging-designers-26fw-fashion-trend": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "18 Emerging Designers Who Are Shaping the Future of Fashion Fashion Oct 27 Meet the next generation of design talent. IYKYK."
+  },
+  "https://www.ssense.com/en-us/editorial/market/best-down-jackets-2026": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "The Season’s Most Stylish New Down Jackets Market Nov 11 The Season’s Most Stylish New Down Jackets"
+  },
+  "https://www.ssense.com/en-us/editorial/market/holiday-gift-ideas-from-the-ssense-staff": {
+   "note": "gift ideas",
+   "s": "SSENSE Editorial",
+   "st": "dibuang-keyword",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Holiday Gift Ideas From the SSENSE Staff Market Dec 9 What we have in our wishlists."
+  },
+  "https://www.ssense.com/en-us/editorial/market/jeans-of-the-season": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Jeans of the Season Market Sep 25 Classic and design-forward denim from ALAÏA, sacai, A.P.C., and more."
+  },
+  "https://www.ssense.com/en-us/editorial/music/corridos-ketamina-cktriz-interview": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Corridos Ketamina Are Making Folk Music for a New Generation Music Nov 13 On ‘Cktriz’, the Mexican-American duo push corridos into new territory while building "
+  },
+  "https://www.ssense.com/en-us/editorial/page/2": {
+   "s": "SSENSE Editorial",
+   "st": "awal-dilewati",
+   "t": "2026-12-12T01:31:16+00:00",
+   "title": "Next"
+  }
+ },
+ "sources_initialized": [
+  "Hypebeast Fashion",
+  "Hypebeast Footwear",
+  "Hypebeast Design",
+  "Highsnobiety",
+  "Dazed",
+  "Field Mag",
+  "SSENSE Editorial",
+  "Dover Street Market"
+ ]
+}
