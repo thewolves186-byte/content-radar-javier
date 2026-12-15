@@ -2,7 +2,7 @@
  "health": {
   "claude": {
    "alerted": false,
-   "fails": 9,
+   "fails": 10,
    "last_error": "ANTHROPIC_API_KEY belum diisi di GitHub Secrets"
   }
  },
