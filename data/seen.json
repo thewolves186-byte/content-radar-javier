@@ -1,23 +1,8 @@
 {
  "health": {
-  "Hypebeast Design": {
-   "alerted": false,
-   "fails": 4,
-   "last_error": "feed kosong / nggak kebaca (bozo=<unknown>:22:2: mismatched tag)"
-  },
-  "Hypebeast Fashion": {
-   "alerted": false,
-   "fails": 4,
-   "last_error": "feed kosong / nggak kebaca (bozo=<unknown>:22:2: mismatched tag)"
-  },
-  "Hypebeast Footwear": {
-   "alerted": false,
-   "fails": 4,
-   "last_error": "feed kosong / nggak kebaca (bozo=<unknown>:22:2: mismatched tag)"
-  },
   "claude": {
    "alerted": false,
-   "fails": 16,
+   "fails": 17,
    "last_error": "ANTHROPIC_API_KEY belum diisi di GitHub Secrets"
   }
  },
