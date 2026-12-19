@@ -2,22 +2,22 @@
  "health": {
   "Hypebeast Design": {
    "alerted": false,
-   "fails": 3,
+   "fails": 4,
    "last_error": "feed kosong / nggak kebaca (bozo=<unknown>:22:2: mismatched tag)"
   },
   "Hypebeast Fashion": {
    "alerted": false,
-   "fails": 3,
+   "fails": 4,
    "last_error": "feed kosong / nggak kebaca (bozo=<unknown>:22:2: mismatched tag)"
   },
   "Hypebeast Footwear": {
    "alerted": false,
-   "fails": 3,
+   "fails": 4,
    "last_error": "feed kosong / nggak kebaca (bozo=<unknown>:22:2: mismatched tag)"
   },
   "claude": {
    "alerted": false,
-   "fails": 21,
+   "fails": 22,
    "last_error": "ANTHROPIC_API_KEY belum diisi di GitHub Secrets"
   }
  },
@@ -1251,6 +1251,13 @@
    "st": "awal-dilewati",
    "t": "2026-12-12T01:31:15+00:00",
    "title": "A Marc Jacobs Holiday: The Pursuit of the Finer Things"
+  },
+  "https://www.highsnobiety.com/p/adidas-end-of-year-sale": {
+   "note": "sale",
+   "s": "Highsnobiety",
+   "st": "dibuang-keyword",
+   "t": "2026-12-19T00:52:47+00:00",
+   "title": "The End-of-Year Sale That'll Have You Seeing Stripes"
   },
   "https://www.highsnobiety.com/p/dr-martens-collabs": {
    "s": "Highsnobiety",
