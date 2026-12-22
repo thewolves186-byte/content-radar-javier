@@ -1,23 +1,8 @@
 {
  "health": {
-  "Hypebeast Design": {
-   "alerted": false,
-   "fails": 4,
-   "last_error": "feed kosong / nggak kebaca (bozo=<unknown>:22:2: mismatched tag)"
-  },
-  "Hypebeast Fashion": {
-   "alerted": false,
-   "fails": 4,
-   "last_error": "feed kosong / nggak kebaca (bozo=<unknown>:22:2: mismatched tag)"
-  },
-  "Hypebeast Footwear": {
-   "alerted": false,
-   "fails": 4,
-   "last_error": "feed kosong / nggak kebaca (bozo=<unknown>:22:2: mismatched tag)"
-  },
   "claude": {
    "alerted": false,
-   "fails": 31,
+   "fails": 32,
    "last_error": "ANTHROPIC_API_KEY belum diisi di GitHub Secrets"
   }
  },
@@ -147,6 +132,13 @@
    "st": "awal-dilewati",
    "t": "2026-12-12T01:31:15+00:00",
    "title": "fragment design Stamps Its Lightning Bolt on Timberland's 6-Inch Boot and 3-Eye Boat Shoe"
+  },
+  "https://hypebeast.com/2026/12/hypebeast-2026-gift-guide-everyday-nike-icons-and-cold-weather-staples": {
+   "note": "gift guide",
+   "s": "Hypebeast Fashion",
+   "st": "dibuang-keyword",
+   "t": "2026-12-22T05:48:52+00:00",
+   "title": "Hypebeast 2026 Gift Guide: Everyday Nike Icons and Cold-Weather Staples"
   },
   "https://hypebeast.com/2026/12/ikea-turns-sound-waves-into-sculptural-chrome-kulturell-bluetooth-speaker-release-info": {
    "s": "Hypebeast Design",
